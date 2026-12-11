@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>code sixteen ninty seven</title>
+  <title>Code Sixteen Ninety Seven</title>
   <link rel="stylesheet" href="style.css"/>
   <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
   <script>
@@ -19,15 +19,15 @@
       <div class="logo" id="logo">
         <img src="media/logo__1_-removebg-preview.png" alt="Company Logo" class="logo-img" />
       </div>
-      
+
 
     <!-- CENTER -->
     <nav id="nav" class="header-center">
       <ul>
-        <li><a href="#hero" data-i18n="nav.home" class="nav-link active"></a></li>
-        <li><a href="#about" data-i18n="nav.about" class="nav-link"></a></li>
+        <li><a href="#name-story" data-i18n="nav.name" class="nav-link active"></a></li>
         <li><a href="#projects" data-i18n="nav.projects" class="nav-link"></a></li>
-        <li><a href="#leadership" data-i18n="leadership.title" class="nav-link"></a></li>
+        <li><a href="#books" data-i18n="nav.books" class="nav-link"></a></li>
+        <li><a href="#about-me" data-i18n="nav.aboutMe" class="nav-link"></a></li>
         <li><a href="#contact" data-i18n="nav.contact" class="nav-link"></a></li>
       </ul>
     </nav>
@@ -40,11 +40,11 @@
           <span class="mobile-menu-icon"></span>
         </button>
         <div class="mobile-menu-dropdown" id="mobileMenuDropdown">
-          <a href="#about" class="mobile-menu-link">About</a>
-          <a href="#projects" class="mobile-menu-link">Projects</a>
-          <a href="#leadership" class="mobile-menu-link">Leadership</a>
-          <a href="#locations" class="mobile-menu-link">Locations</a>
-          <a href="#contact" class="mobile-menu-link">Contact</a>
+          <a href="#name-story" class="mobile-menu-link" data-i18n="nav.name"></a>
+          <a href="#projects" class="mobile-menu-link" data-i18n="nav.projects"></a>
+          <a href="#books" class="mobile-menu-link" data-i18n="nav.books"></a>
+          <a href="#about-me" class="mobile-menu-link" data-i18n="nav.aboutMe"></a>
+          <a href="#contact" class="mobile-menu-link" data-i18n="nav.contact"></a>
         </div>
       </div>
       <div class="lang-switcher" id="lang-switcher">
@@ -66,10 +66,10 @@
         <img src="media/body_logo-removebg-preview.png" alt="Hero Logo" class="hero-logo-img" />
       </div>
       <div class="light-blob"></div>
-      
+
     </div>
     <div class="hero-center">
-    
+
     </div>
     <div class="scroll-down" id="scrollDown">
       <span class="arrow"></span>
@@ -79,12 +79,18 @@
     </div>
   </section>
 
-  <!-- About Section -->
-  <section id="about" class="section reveal">
+  <!-- The Story of the Name Section (same markup as the former About section) -->
+  <section id="name-story" class="section reveal">
     <div class="container">
-      <h2 class="section-title" data-i18n="about.title"></h2>
+      <h2 class="section-title" data-i18n="nameStory.title"></h2>
       <div class="about-card glass">
-        <p data-i18n="about.desc"></p>
+        <p><strong data-i18n="nameStory.question"></strong></p>
+        <p data-i18n="nameStory.intro"></p>
+        <!-- The verse stays in Arabic in all languages -->
+        <p lang="ar" dir="rtl">﴿مَنْ عَمِلَ صَالِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُ حَيَاةً طَيِّبَةً ۖ وَلَنَجْزِيَنَّهُمْ أَجْرَهُم بِأَحْسَنِ مَا كَانُوا يَعْمَلُونَ﴾</p>
+        <!-- Verse translation: shown in EN and TR only (empty, hidden in AR) -->
+        <p data-i18n="nameStory.translation"></p>
+        <p data-i18n="nameStory.closing"></p>
       </div>
     </div>
   </section>
@@ -94,115 +100,135 @@
     <div class="container">
       <h2 class="section-title" data-i18n="projects.title"></h2>
       <div class="project-filters">
-        <button class="filter-btn active" data-filter="all" data-i18n="projects.filters.all"></button>
-        <button class="filter-btn" data-filter="healthcare" data-i18n="projects.filters.healthcare"></button>
-        <button class="filter-btn" data-filter="education" data-i18n="projects.filters.education"></button>
+        <p class="project-desc" data-i18n="projects.subtitle"></p>
       </div>
       <div class="projects-grid" id="projectsGrid">
-        <!-- Project cards injected by JS -->
-      </div>
-    </div>
-    <!-- Project Modal -->
-    <div class="modal" id="projectModal">
-      <div class="modal-content glass">
-        <button class="modal-close" id="closeProjectModal">&times;</button>
-        <div id="modalProjectContent"></div>
+
+        <!-- Project 1: Diabetes Platform -->
+        <div class="project-card">
+          <div class="project-img"><img src="media/diyabetliyim.png" alt="Diabetes Platform" style="width:100%;height:100%;object-fit:contain;max-height:120px;"></div>
+          <div class="project-content">
+            <div>
+              <div class="project-title" data-i18n="projects.diabetes.title"></div>
+              <div class="project-desc" data-i18n="projects.diabetes.desc"></div>
+              <div class="project-desc"><small data-i18n="projects.diabetes.versions"></small></div>
+            </div>
+            <div class="project-actions">
+              <div class="project-tags">
+                <a class="project-details-btn" href="https://diyabet-ar.vercel.app/index.html" target="_blank" rel="noopener" data-i18n="projects.diabetes.demoAr"></a>
+                <a class="project-details-btn" href="https://diyabetliyim.vercel.app/index.html" target="_blank" rel="noopener" data-i18n="projects.diabetes.demoTr"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Alnandeha -->
+        <div class="project-card">
+          <!-- PROJECT_IMAGE_ALNANDEHA: temporary image (site logo), replace with a screenshot later -->
+          <div class="project-img"><img src="media/logo__1_-removebg-preview.png" alt="Alnandeha" style="width:100%;height:100%;object-fit:contain;max-height:120px;"></div>
+          <div class="project-content">
+            <div>
+              <div class="project-title" data-i18n="projects.alnandeha.title"></div>
+              <div class="project-desc" data-i18n="projects.alnandeha.desc"></div>
+            </div>
+            <div class="project-actions">
+              <div class="project-tags">
+                <a class="project-details-btn" href="https://alnandeha-demo-web.onrender.com" target="_blank" rel="noopener" data-i18n="projects.alnandeha.demo"></a>
+              </div>
+            </div>
+            <div class="project-desc"><small data-i18n="projects.alnandeha.note"></small></div>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- Leadership Team Section -->
-  <section id="leadership" class="section reveal">
+  <!-- Books Section (same markup as Projects) -->
+  <section id="books" class="section reveal">
     <div class="container">
-      <h2 class="section-title" data-i18n="leadership.title"></h2>
+      <h2 class="section-title" data-i18n="books.title"></h2>
+      <div class="project-filters">
+        <p class="project-desc" data-i18n="books.series"></p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Book 1: C++ syntax -->
+        <div class="project-card">
+          <div class="project-img"><img src="media/book1-cover.jpg" alt="C++ from Zero – Book 1" style="width:100%;height:100%;object-fit:contain;max-height:120px;"></div>
+          <div class="project-content">
+            <div>
+              <div class="project-title" data-i18n="books.book1.title"></div>
+              <div class="project-desc" data-i18n="books.book1.desc"></div>
+            </div>
+            <div class="project-actions">
+              <!-- AMAZON_LINK_BOOK_1: replace this <button> with
+                   <a class="project-details-btn" href="AMAZON_URL" target="_blank" rel="noopener" data-i18n="books.buy"></a> -->
+              <button class="project-details-btn" disabled aria-disabled="true" data-i18n="books.comingSoon"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 2: Algorithms & Programming Problems (Part 1) -->
+        <div class="project-card">
+          <!-- COVER_BOOK_2: replace media/book2-cover-placeholder.svg with the real cover -->
+          <div class="project-img"><img src="media/book2-cover-placeholder.svg" alt="C++ from Zero – Book 2" style="width:100%;height:100%;object-fit:contain;max-height:120px;"></div>
+          <div class="project-content">
+            <div>
+              <div class="project-title" data-i18n="books.book2.title"></div>
+              <div class="project-desc" data-i18n="books.book2.desc"></div>
+            </div>
+            <div class="project-actions">
+              <!-- AMAZON_LINK_BOOK_2: replace this <button> with
+                   <a class="project-details-btn" href="AMAZON_URL" target="_blank" rel="noopener" data-i18n="books.buy"></a> -->
+              <button class="project-details-btn" disabled aria-disabled="true" data-i18n="books.comingSoon"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 3: Completing the language (advanced C++) -->
+        <div class="project-card">
+          <!-- COVER_BOOK_3: replace media/book3-cover-placeholder.svg with the real cover -->
+          <div class="project-img"><img src="media/book3-cover-placeholder.svg" alt="C++ from Zero – Book 3" style="width:100%;height:100%;object-fit:contain;max-height:120px;"></div>
+          <div class="project-content">
+            <div>
+              <div class="project-title" data-i18n="books.book3.title"></div>
+              <div class="project-desc" data-i18n="books.book3.desc"></div>
+            </div>
+            <div class="project-actions">
+              <!-- AMAZON_LINK_BOOK_3: replace this <button> with
+                   <a class="project-details-btn" href="AMAZON_URL" target="_blank" rel="noopener" data-i18n="books.buy"></a> -->
+              <button class="project-details-btn" disabled aria-disabled="true" data-i18n="books.comingSoon"></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section (same markup as the former team section) -->
+  <section id="about-me" class="section reveal">
+    <div class="container">
+      <h2 class="section-title" data-i18n="aboutMe.title"></h2>
       <div class="leadership-grid">
-        <!-- Card 1: Mohammad Ragab -->
         <div class="leadership-card glass">
           <div class="leadership-photo">
-            <img src="media/RACAP.jpeg" alt="Mohammad Rajab" />
+            <img src="media/ola-abd-almoty.jpeg" alt="Ola Abd Almoty" />
           </div>
           <div class="leadership-info">
-            <h3 class="leadership-name" data-i18n="leadership.mohammad.name"></h3>
-            <div class="leadership-title" data-i18n="leadership.mohammad.title"></div>
-            <p class="leadership-bio" data-i18n="leadership.mohammad.bio"></p>
+            <h3 class="leadership-name" data-i18n="aboutMe.name"></h3>
+            <div class="leadership-title" data-i18n="aboutMe.role"></div>
+            <p class="leadership-bio" data-i18n="aboutMe.bio"></p>
             <div class="leadership-icons">
-              <a href="mailto:rajabbojaerami@gmail.com" title="Email">
+              <a href="https://www.instagram.com/code.16.97/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram">
+                <span class="icon-placeholder"></span>
+              </a>
+              <a href="https://www.linkedin.com/in/oula-abd-al-moty92/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
                 <span class="icon-placeholder"></span>
               </a>
             </div>
           </div>
-        </div>
-        <!-- Card 2: Oula -->
-        <div class="leadership-card glass">
-          <div class="leadership-photo">
-            <img src="media/OULA.jpeg" alt="Oula Abd Almoty" />
-          </div>
-          <div class="leadership-info">
-            <h3 class="leadership-name" data-i18n="leadership.oula.name"></h3>
-            <div class="leadership-title" data-i18n="leadership.oula.title"></div>
-            <p class="leadership-bio" data-i18n="leadership.oula.bio"></p>
-            <div class="leadership-icons">
-              <a href="https://www.linkedin.com/in/oula-abd-al-moty92/" target="_blank" rel="noopener" title="LinkedIn">
-                <span class="icon-placeholder"></span>
-              </a>
-              <a href="mailto:oulaabdal.motyy@gmail.com" title="Email">
-                <span class="icon-placeholder"></span>
-              </a>
-            </div>
-          </div>
-        </div>
-        <!-- Card 3: Alaa -->
-        <div class="leadership-card glass">
-          <div class="leadership-photo">
-            <img src="media/ALAA.jpg" alt="Alaa S" />
-            
-          </div>
-          <div class="leadership-info">
-            <h3 class="leadership-name" data-i18n="leadership.alaa.name"></h3>
-            <div class="leadership-title" data-i18n="leadership.alaa.title"></div>
-            <p class="leadership-bio" data-i18n="leadership.alaa.bio"></p>
-            <div class="leadership-icons">
-              <a href="https://www.linkedin.com/in/alaa-sharifeh-434802197/" target="_blank" rel="noopener" title="LinkedIn">
-                <span class="icon-placeholder"></span>
-              </a>
-              <a href="mailto:alaa.sharifeh@gmail.com" title="Email">
-                <span class="icon-placeholder"></span>
-              </a>
-            </div>
-          </div>
-        </div>
-        <!-- Card 5: Ahmad -->
-        <div class="leadership-card glass">
-          <div class="leadership-photo">
-            <img src="media/ahmed.jpeg" alt="Ahmad" />
-          </div>
-          <div class="leadership-info">
-            <h3 class="leadership-name" data-i18n="leadership.ahmad.name"></h3>
-            <div class="leadership-title" data-i18n="leadership.ahmad.title"></div>
-            <p class="leadership-bio" data-i18n="leadership.ahmad.bio"></p>
-            <div class="leadership-icons">
-              <a href="https://www.facebook.com/ahmd.bjyrmy.2025?locale=ar_AR" target="_blank" rel="noopener" title="Facebook">
-                <span class="icon-placeholder"></span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Locations Section -->
-  <section id="locations" class="section reveal">
-    <div class="container">
-      <h2 class="section-title" data-i18n="locations.title"></h2>
-      <div class="locations-cards">
-        <div class="location-card glass">
-          <span class="map-pin"></span>
-          <span data-i18n="locations.zonguldak"></span>
-        </div>
-        <div class="location-card glass">
-          <span class="map-pin"></span>
-          <span data-i18n="locations.istanbul"></span>
         </div>
       </div>
     </div>
@@ -216,15 +242,7 @@
         <div class="contact-info">
           <div class="contact-item">
             <span class="contact-icon phone"></span>
-            <a href="https://wa.me/905364605693" target="_blank" rel="noopener" class="contact-whatsapp">+90 536 460 56 93</a>
-          </div>
-          <div class="contact-item">
-            <span class="contact-icon phone"></span>
-            <a href="https://wa.me/905364621156" target="_blank" rel="noopener" class="contact-whatsapp">+90 536 462 1156</a>
-          </div>
-          <div class="contact-item">
-            <span class="contact-icon phone"></span>
-            <a href="https://wa.me/963934549680" target="_blank" rel="noopener" class="contact-whatsapp">+963 934 549 680</a>
+            <a href="https://wa.me/905364605693" target="_blank" rel="noopener" class="contact-whatsapp" dir="ltr">+90 536 460 56 93</a>
           </div>
           <div class="contact-item">
             <span class="contact-icon email"></span>
@@ -238,17 +256,18 @@
               <span class="form-error"></span>
             </div>
             <div class="form-group">
-              <input type="text" id="contactService" name="service" required placeholder="" data-i18n-placeholder="contact.form.service"/>
+              <input type="email" id="contactEmail" name="email" required placeholder="" data-i18n-placeholder="contact.form.email"/>
               <span class="form-error"></span>
             </div>
           </div>
           <div class="contact-form-row">
             <div class="form-group">
-              <input type="text" id="contactNote" name="note" placeholder="" data-i18n-placeholder="contact.form.note"/>
-              <span class="form-error"></span>
-            </div>
-            <div class="form-group">
-              <input type="email" id="contactEmail" name="email" required placeholder="" data-i18n-placeholder="contact.form.email"/>
+              <select id="contactService" name="service" required>
+                <option value="" disabled selected data-i18n="contact.form.service"></option>
+                <option value="website" data-i18n="contact.form.options.website"></option>
+                <option value="training" data-i18n="contact.form.options.training"></option>
+                <option value="book" data-i18n="contact.form.options.book"></option>
+              </select>
               <span class="form-error"></span>
             </div>
           </div>
@@ -269,37 +288,33 @@
       <button class="modal-close" id="closeServiceModal">&times;</button>
       <form id="serviceForm">
            <div class="modal-step" data-step="1">
-             <label for="serviceName">Name</label>
-             <input type="text" id="serviceName" name="name" required placeholder="" data-i18n-placeholder="service.form.name" />
+             <label for="serviceName" data-i18n="contact.form.name"></label>
+             <input type="text" id="serviceName" name="name" required placeholder="" data-i18n-placeholder="contact.form.name" />
              <span class="form-error"></span>
            </div>
            <div class="modal-step" data-step="2" style="display:none;">
-             <label for="serviceTypeText">Service you want</label>
-             <input type="text" id="serviceTypeText" name="service" required placeholder="" data-i18n-placeholder="service.form.service" />
-             <small>For example: web, mobile application, etc.</small>
+             <label for="serviceTypeText" data-i18n="contact.form.service"></label>
+             <select id="serviceTypeText" name="service" required>
+               <option value="" disabled selected data-i18n="contact.form.service"></option>
+               <option value="website" data-i18n="contact.form.options.website"></option>
+               <option value="training" data-i18n="contact.form.options.training"></option>
+               <option value="book" data-i18n="contact.form.options.book"></option>
+             </select>
              <span class="form-error"></span>
            </div>
            <div class="modal-step" data-step="3" style="display:none;">
-             <label for="serviceNote">Note</label>
-             <input type="text" id="serviceNote" name="note" placeholder="" data-i18n-placeholder="service.form.note" />
+             <label for="serviceEmail" data-i18n="contact.form.email"></label>
+             <input type="email" id="serviceEmail" name="email" required placeholder="" data-i18n-placeholder="contact.form.email" />
              <span class="form-error"></span>
            </div>
            <div class="modal-step" data-step="4" style="display:none;">
-             <label for="serviceEmail">Email</label>
-             <input type="email" id="serviceEmail" name="email" required placeholder="" data-i18n-placeholder="service.form.email" />
+             <label for="serviceMessage" data-i18n="contact.form.message"></label>
+             <textarea id="serviceMessage" name="message" required placeholder="" data-i18n-placeholder="contact.form.message"></textarea>
              <span class="form-error"></span>
            </div>
            <div class="modal-step" data-step="5" style="display:none;">
-             <label for="serviceMessage">Describe your website</label>
-             <textarea id="serviceMessage" name="message" required placeholder="" data-i18n-placeholder="service.form.message"></textarea>
-             <span class="form-error"></span>
-           </div>
-           <div class="modal-step" data-step="6" style="display:none;">
              <div class="service-summary" id="serviceSummary"></div>
            </div>
-        <div class="modal-step" data-step="4" style="display:none;">
-          <div class="service-summary" id="serviceSummary"></div>
-        </div>
         <div class="modal-actions">
           <button type="button" class="btn-glow" id="prevStep" data-i18n="service.prev"></button>
           <button type="button" class="btn-glow" id="nextStep" data-i18n="service.next"></button>
