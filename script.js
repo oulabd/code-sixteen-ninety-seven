@@ -1,79 +1,107 @@
 // --- Translation Dictionary ---
 const i18n = {
   en: {
-    companyName: "code sixteen ninty seven",
-    nav: { home: "Home", about: "About", projects: "Projects", founder: "Founder", contact: "Contact" },
+    companyName: "Code Sixteen Ninety Seven",
+    nav: { home: "Home", about: "About", projects: "Projects", books: "Books", founder: "Founder", contact: "Contact" },
     header: { requestService: "Request a Service" },
     hero: {
       tagline: "Building digital solutions that matter.",
+
       scroll: "Scroll Down"
     },
     about: {
-      title: "About Us",
-      desc: "We were founded two years ago. We have completed several real projects for clients in various fields. Among the most prominent are: a platform that handles Canadian immigration applications for a company specializing in immigration services, as well as health and education platforms, and others."
+      title: "Why Code 16.97?",
+      desc: "The name Code 16.97 is inspired by Surah An-Nahl, Chapter 16, Verse 97: “Whoever does good, whether male or female, while being a believer, We will surely grant them a good life, and We will certainly reward them according to the best of what they used to do.” To me, this verse is more than a meaningful passage. It is a principle I choose to live by: to do good, to pursue excellence in what I do, and to make what I build meaningful and valuable. This is where 16:97 comes from — a constant reminder that excellence in our work is part of the journey, and that what we build today should leave a positive impact. In every line of code, every lesson, and every project — the goal is to build with purpose and excellence."
     },
     projects: {
       title: "Projects",
-      filters: { all: "All", healthcare: "Healthcare", education: "Education" },
       details: {
         diabetes: {
-          title: "My Diabetes Friend / Diyabetliyim",
-          desc: "A diabetes tracking platform for patients and doctors. Features daily readings, feedback, and multilingual support (Arabic, Turkish).",
-          tags: ["Web App", "Healthcare", "Multilingual"]
+          title: "Diabetes Platform",
+          desc: "A digital platform that helps people with diabetes track and organize their health data easily: blood sugar and insulin readings, medical notes, lab tests, and appointments. It connects patients directly with their doctor, who can see readings instantly, add comments, and follow up day by day.",
+          tags: [],
+          buttons: [
+            { label: "Arabic / English demo", url: "https://diyabet-ar.vercel.app/index.html" }
+          ]
         },
-        hospital: {
-          title: "Healthcare Appointment & Hospital Management System",
-          desc: "Multi-language (English & Arabic) system for appointment booking, hospital administration, and patient records.",
-          tags: ["Web App", "Healthcare", "Admin"]
+        diabetesTurkish: {
+          title: "Diabetes Platform (Turkish Version)",
+          desc: "A digital platform that helps people with diabetes track and organize their health data easily: blood sugar and insulin readings, medical notes, lab tests, and appointments. It connects patients directly with their doctor, who can see readings instantly, add comments, and follow up day by day.",
+          tags: [],
+          buttons: [
+            { label: "Turkish demo", url: "https://diyabetliyim.vercel.app/index.html" }
+          ]
         },
-        school: {
-          title: "School Management Website",
-          desc: "A modern school landing page and student/parent information system. Designed for easy access and management.",
-          tags: ["Web App", "Education"]
+        alnandeha: {
+          title: "Alnandeha",
+          desc: "A Syrian food ordering and delivery platform with a dedicated interface for every role: customers order and track their orders, sellers manage their menus and orders, drivers pick up and deliver, accountants follow payments and accounts, and the admin controls the whole system from one dashboard.",
+          tags: [],
+          buttons: [
+            { label: "Live demo", url: "https://alnandeha-demo-web.onrender.com" }
+          ]
+        },
+        itqan: {
+          title: "Itqan (إتقان)",
+          desc: "A complete learning platform for an educational institute in Syria, built for Grade 9 and Baccalaureate (scientific and literary) students. A web app that looks and feels like a mobile app.",
+          tags: ["In progress"],
+          features: [
+            "AI-generated comprehension questions for every lesson and subject",
+            "Lessons unlock in order, with a progress bar and weak-point tracking",
+            "Past national exam questions and teacher-made tests",
+            "Dashboards for students, teachers, parents, and the institute admin",
+            "Parents follow their child's progress and teacher evaluations",
+            "Flexible subscriptions: full package or single subjects"
+          ],
+          buttons: [
+            { label: "Coming soon", url: "#", disabled: true }
+          ]
         }
       },
-      viewDetails: "View Details"
+    },
+    books: {
+      title: "Books",
+      items: {
+        book1: {
+          title: "C++ syntax",
+          desc: "C++ syntax explained from scratch in Arabic, step by step, with practical examples for every lesson.",
+          amazonLabel: "Order from Amazon"
+        },
+        book2: {
+          title: "Algorithms & Programming Problems (Part 1)",
+          desc: "Structured problem solving: thinking, algorithm, flowchart, code, and why the solution works — with practice problems.",
+          amazonLabel: "Coming soon on Amazon"
+        },
+        book3: {
+          title: "Completing the language (advanced C++)",
+          desc: "Completing C++ with advanced topics and detailed, in-depth explanations.",
+          amazonLabel: "Coming soon on Amazon"
+        },
+        book4: {
+          title: "Algorithms & Programming Problems (Part 2)",
+          desc: "More structured problem solving at a higher level: thinking, algorithm, flowchart, code, and why the solution works — with practice problems built on advanced C++.",
+          amazonLabel: "Coming soon on Amazon"
+        }
+      }
     },
       leadership: {
-        title: "Leadership Team",
+        title: "About Me",
         oula: {
-          name: "Oula Abd Almoty",
-          title: "Founder & Lead Software Engineer",
-          bio: "Founder & Lead Software Engineer. Responsible for the complete software design of the platform, systems development, technical infrastructure management, and ensuring the quality and security of digital solutions. Oversees the transformation of health and administrative requirements into integrated, scalable technical systems, and leads the technical vision from concept to execution. Software Engineering Manager and Full-Stack Web Developer with over 5 years of experience in building scalable, multilingual, and healthcare-focused digital platforms. Leads the software development department and oversees system architecture, code quality, and technical strategy."
+          name: "Ola Abd Almoty",
+          title: "Software Engineer & Programming Educator",
+          bio: "I’m Ola Abd Almoty, a Software Engineer with around five years of experience in software development and building digital solutions. I have worked on diverse projects with different companies and have also trained and taught students programming in Türkiye. Today, I am building Code 16.97 as an educational and technology brand that brings together software development and programming education. I write programming books in Arabic, create practical educational content, and develop websites, web applications, and digital solutions for real-world needs. I believe programming is not about memorizing code. It is about understanding problems, analyzing them, and building the right solutions. Code Smart, Not Hard."
         },
-        mohammad: {
-          name: "Mohammad Rajab Bojerami",
-          title: "Health Systems & Operations Manager",
-          bio: "Health Systems & Operations Manager. A health sciences graduate with experience in team management and coordination among all parties. Acts as the main link between the founder, technical team, and external relations team. Fully manages the project, organizes workflow, monitors execution, and ensures all efforts are aligned with a unified vision. University graduate with more than 8 years of experience in general administration and project management. Specialized in operational planning, organizational coordination, and managing large-scale projects with a strong focus on efficiency, governance, and delivery."
-        },
-        alaa: {
-          name: "Alaa Sharifa",
-          title: "Communications & Public Relations Manager",
-          bio: "Communications & Public Relations Manager. A communications engineer with professional experience in communication and relationship building. Manages communication channels, coordinates with entities and individuals, and represents the project in direct and official communications, ensuring a professional and clear image for the project. Telecommunications Engineering graduate with over 8 years of experience in public relations and sales management. Expert in client communication, strategic partnerships, brand representation, and managing customer relationships across technical and business environments."
-        }
-        ,
-        mohammadkhadra: {
-          name: "Mohammad Khadra",
-          title: "Regional Healthcare & Government Relations Representative",
-          bio: "Pharmacist serving as the project's representative in Syria and Jordan, leading the presentation of the health platform to official bodies and relevant institutions. Contributes to building bridges with governments and the health sector, and professionally represents the project in meetings and official presentations."
-        },
-        ahmad: {
-          name: "Ahmad Bojerami",
-          title: "Government Liaison – Syria",
-          bio: "Works on coordinating and communicating with government entities in Syria, participates in presenting the project, and builds official channels for cooperation, helping to connect the project with the institutional landscape inside Syria."
-        }
+
       },
-    locations: {
-      title: "Locations",
-      zonguldak: "Zonguldak – Kozlu Branch",
-      istanbul: "Istanbul – Avcılar Branch"
-    },
     contact: {
       title: "Contact",
       form: {
-        name: "Full Name",
-        service: "Service Name",
-        note: "Note (optional)",
+        name: "Name",
+        service: "Service",
+        services: {
+          websiteDevelopment: "Website Development",
+          training: "Training",
+          bookInquiry: "Book Inquiry"
+        },
         email: "Email",
         message: "Message",
         send: "Send"
@@ -85,8 +113,7 @@ const i18n = {
             name: "Full Name",
             service: "Service you want",
             note: "Note (optional)",
-            email: "Email",
-            message: "Describe your website"
+            email: "Email"
           },
           // ...existing keys...
         },
@@ -109,81 +136,108 @@ const i18n = {
     }
   },
   ar: {
-    companyName: "code sixteen ninty seven",
-    nav: { home: "الرئيسية", about: "من نحن", projects: "المشاريع", founder: "المؤسس", contact: "تواصل" },
+    companyName: "Code Sixteen Ninety Seven",
+    nav: { home: "الرئيسية", about: "من نحن", projects: "المشاريع", books: "الكتب", founder: "المؤسس", contact: "تواصل" },
     header: { requestService: "طلب خدمة" },
     hero: {
       tagline: "نبني حلولاً رقمية تحدث فرقاً.",
       scroll: "مرر للأسفل"
     },
     about: {
-      title: "من نحن",
-      desc: "تأسسنا منذ عامين. أنجزنا عدة مشاريع حقيقية لعملاء في مجالات متنوعة. من أبرزها: منصة معالجة طلبات الهجرة الكندية لشركة متخصصة في خدمات الهجرة، بالإضافة إلى منصات الصحة والتعليم وغيرها."
+      title: "لماذا Code 16.97؟",
+      desc: "استُلهم اسم Code 16.97 من سورة النحل، السورة رقم 16، والآية 97: ﴿مَنْ عَمِلَ صَالِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُ حَيَاةً طَيِّبَةً ۖ وَلَنَجْزِيَنَّهُمْ أَجْرَهُم بِأَحْسَنِ مَا كَانُوا يَعْمَلُونَ﴾ هذه الآية بالنسبة لي ليست مجرد آية أُعجبت بمعناها، بل مبدأ أختاره لنظام حياتي: أن يكون العمل صالحًا، وأن يُؤدّى بإتقان، وأن يكون لكل ما نبنيه معنى وقيمة. ومن هنا جاء اسم 16:97، ليكون تذكيرًا دائمًا بأن الإتقان في العمل هو جزء من الطريق، وأن ما نبنيه اليوم يجب أن يحمل أثرًا طيبًا. في كل سطر كود، وفي كل درس، وفي كل مشروع — نطمح أن يكون العمل متقنًا وذا معنى."
     },
     projects: {
       title: "المشاريع",
-      filters: { all: "الكل", healthcare: "الصحة", education: "التعليم" },
       details: {
         diabetes: {
-          title: "صديقي السكري / Diyabetliyim",
-          desc: "منصة متابعة السكري للمرضى والأطباء. تتضمن قراءات يومية، ملاحظات، ودعم لغات متعددة (العربية، التركية).",
-          tags: ["تطبيق ويب", "الصحة", "متعدد اللغات"]
+          title: "منصة السكري",
+          desc: "منصة رقمية تساعد مرضى السكري على متابعة بياناتهم الصحية وتنظيمها بسهولة: تسجيل قراءات السكر والأنسولين، والملاحظات الطبية، والتحاليل، والمواعيد. تربط المريض بطبيبه مباشرة، فيرى الطبيب القراءات فوراً ويعلّق عليها ويتابع الحالة أولاً بأول.",
+          tags: [],
+          buttons: [
+            { label: "عربي / English", url: "https://diyabet-ar.vercel.app/index.html" }
+          ]
         },
-        hospital: {
-          title: "نظام المواعيد وإدارة المستشفيات",
-          desc: "نظام متعدد اللغات (إنجليزي وعربي) لحجز المواعيد، إدارة المستشفى، وسجلات المرضى.",
-          tags: ["تطبيق ويب", "الصحة", "إدارة"]
+        diabetesTurkish: {
+          title: "منصة السكري (النسخة التركية)",
+          desc: "منصة رقمية تساعد مرضى السكري على متابعة بياناتهم الصحية وتنظيمها بسهولة: تسجيل قراءات السكر والأنسولين، والملاحظات الطبية، والتحاليل، والمواعيد. تربط المريض بطبيبه مباشرة، فيرى الطبيب القراءات فوراً ويعلّق عليها ويتابع الحالة أولاً بأول.",
+          tags: [],
+          buttons: [
+            { label: "النسخة التركية", url: "https://diyabetliyim.vercel.app/index.html" }
+          ]
         },
-        school: {
-          title: "موقع إدارة المدارس",
-          desc: "موقع حديث للمدرسة ونظام معلومات للطلاب/الأهالي. مصمم للوصول والإدارة بسهولة.",
-          tags: ["تطبيق ويب", "التعليم"]
+        alnandeha: {
+          title: "عالندهة",
+          desc: "منصة سورية لطلب الطعام وتوصيله، فيها واجهة خاصة لكل دور: الزبون يطلب ويتابع طلبه، والبائع يدير قائمته وطلباته، والسائق يستلم الطلبات ويوصلها، والمحاسب يتابع الحسابات والمدفوعات، والأدمن يتحكم بكامل النظام من لوحة تحكم واحدة.",
+          tags: [],
+          buttons: [
+            { label: "شاهد الديمو", url: "https://alnandeha-demo-web.onrender.com" }
+          ]
+        },
+        itqan: {
+          title: "إتقان",
+          desc: "منصة تعليمية متكاملة لمعهد تعليمي في سوريا، مخصّصة لطلاب التاسع والبكالوريا (علمي وأدبي). تطبيق ويب بتجربة وشكل تطبيق موبايل.",
+          tags: ["قيد العمل"],
+          features: [
+            "أسئلة فهم مولّدة بالذكاء الاصطناعي لكل درس ولكل مادة",
+            "فتح الدروس بالتسلسل مع شريط تقدّم وتحديد نقاط الضعف",
+            "أسئلة دورات سابقة واختبارات يضيفها المدرّسون",
+            "لوحات تحكّم للطالب والمدرّس والأهل وإدارة المعهد",
+            "متابعة الأهل لتقدّم أبنائهم وتقييمات المدرّسين",
+            "اشتراكات مرنة: باقة كاملة أو مواد منفردة"
+          ],
+          buttons: [
+            { label: "قريباً", url: "#", disabled: true }
+          ]
         }
       },
-      viewDetails: "عرض التفاصيل"
+    },
+    books: {
+      title: "الكتب",
+      items: {
+        book1: {
+          title: "قواعد لغة C++",
+          desc: "شرح قواعد لغة C++ من الصفر بالعربي، خطوة بخطوة، مع أمثلة عملية لكل درس.",
+          amazonLabel: "اطلب من أمازون"
+        },
+        book2: {
+          title: "الخوارزميات والمسائل البرمجية (الجزء الأول)",
+          desc: "حل المسائل البرمجية بطريقة منظمة: التفكير، الخوارزمية، المخطط، الكود، ولماذا يعمل الحل، مع مسائل للتدريب.",
+          amazonLabel: "قريباً على أمازون"
+        },
+        book3: {
+          title: "استكمال لغة C++ (مواضيع متقدمة)",
+          desc: "استكمال لغة C++ بمواضيع متقدمة وشرح مفصّل وموسّع.",
+          amazonLabel: "قريباً على أمازون"
+        },
+        book4: {
+          title: "الخوارزميات ومسائل البرمجة (الجزء الثاني)",
+          desc: "حل منظّم لمسائل بمستوى أعلى: التفكير، الخوارزمية، المخطط التدفقي، الكود، ولماذا يعمل الحل — مع مسائل للتدريب باستخدام C++ المتقدمة.",
+          amazonLabel: "قريباً على أمازون"
+        }
+      }
     },
       leadership: {
-        title: "فريق القيادة",
+        title: "نبذة عني",
         oula: {
           name: "علا عبد المعطي",
-          title: "المؤسِّسة & قائدة التطوير البرمجي",
-          bio: "المؤسِّسة وقائدة التطوير البرمجي. مسؤولة عن التصميم البرمجي الكامل للمنصة، تطوير الأنظمة، إدارة البنية التقنية، وضمان جودة وأمان الحلول الرقمية. تشرف على تحويل المتطلبات الصحية والإدارية إلى أنظمة تقنية متكاملة وقابلة للتوسع، وتقود الرؤية التقنية للمشروع من الفكرة حتى التنفيذ. مدير هندسة البرمجيات ومطور ويب متكامل بخبرة تزيد عن 5 سنوات في بناء منصات رقمية قابلة للتوسع ومتعددة اللغات وتركز على الصحة. تقود قسم تطوير البرمجيات وتشرف على هندسة الأنظمة وجودة الكود والاستراتيجية التقنية."
+          title: "مهندسة برمجيات ومدرّبة برمجة",
+          bio: "أنا علا عبد المعطي، مهندسة برمجيات بخبرة تمتد لنحو خمس سنوات في تطوير البرمجيات وبناء الحلول الرقمية. عملت على مشاريع متنوعة مع شركات مختلفة، كما خضت تجربة تدريب وتعليم البرمجة للطلاب في تركيا. أعمل اليوم على تطوير Code 16.97 كبراند تعليمي وتقني يجمع بين تطوير البرمجيات والتعليم. أكتب كتبًا لتعليم البرمجة باللغة العربية، وأقدّم محتوى تعليميًا عمليًا، وأطوّر مواقع وتطبيقات وحلولًا رقمية تلبي احتياجات حقيقية. أؤمن أن البرمجة لا تتعلق بحفظ الأكواد، بل بفهم المشكلة، وتحليلها، وبناء الحل المناسب لها. Code Smart, Not Hard."
         },
-        mohammad: {
-          name: "محمد رجب بجيرمي",
-          title: "مدير أنظمة الصحة والعمليات",
-          bio: "مدير أنظمة الصحة والعمليات. خريج علوم صحية يتمتع بخبرة في إدارة الفرق وتنسيق العمل بين جميع الأطراف. يُعد حلقة الوصل الأساسية بين المؤسِّسة، الفريق التقني، وفريق العلاقات والتواصل الخارجي. يتولى إدارة المشروع بشكل كامل، تنظيم سير العمل، متابعة التنفيذ، وضمان انسجام جميع الجهود ضمن رؤية واحدة. خريج جامعي بخبرة تزيد عن 8 سنوات في الإدارة العامة وإدارة المشاريع. متخصص في التخطيط التشغيلي والتنسيق التنظيمي وإدارة المشاريع الكبيرة مع تركيز قوي على الكفاءة والحوكمة والتنفيذ."
-        },
-        alaa: {
-          name: "آلاء شريفة",
-          title: "مديرة الاتصالات والعلاقات العامة",
-          bio: "مديرة الاتصالات والعلاقات العامة. مهندسة اتصالات تتمتع بخبرة في التواصل المهني وبناء العلاقات. تتولى إدارة قنوات الاتصال، التنسيق مع الجهات والأفراد، وتمثيل المشروع في التواصل المباشر والرسمي، بما يضمن صورة احترافية وواضحة للمشروع. خريجة هندسة اتصالات بخبرة تزيد عن 8 سنوات في العلاقات العامة وإدارة المبيعات. خبيرة في التواصل مع العملاء والشراكات الاستراتيجية وتمثيل العلامة التجارية وإدارة علاقات العملاء في البيئات التقنية والتجارية."
-        }
-        ,
-        mohammadkhadra: {
-          name: "محمد خضرة",
-          title: "ممثل العلاقات الصحية والحكومية – إقليمي",
-          bio: "صيدلاني يعمل كواجهة للمشروع في سوريا والأردن، ويقود عرض المنصة الصحية أمام الجهات الرسمية والمؤسسات المعنية. يساهم في بناء جسور التواصل مع الحكومات والقطاع الصحي، ويمثل المشروع بشكل مهني في الاجتماعات والعروض الرسمية."
-        },
-        ahmad: {
-          name: " أحمد بجيرمي",
-          title: "منسّق العلاقات الحكومية – سوريا",
-          bio: "يعمل على التنسيق والتواصل مع الجهات الحكومية في سوريا، ويشارك في عرض المشروع وبناء قنوات رسمية للتعاون، بما يسهم في ربط المشروع بالواقع المؤسسي داخل سوريا."
-        }
+
       },
-    locations: {
-      title: "الفروع",
-      zonguldak: "فرع زونغولداك – كوزلو",
-      istanbul: "فرع اسطنبول – أفجلار"
-    },
     contact: {
       title: "تواصل",
       form: {
-        name: "الاسم الكامل",
-        service: "اسم الخدمة",
-        note: "ملاحظة (اختياري)",
+        name: "الاسم",
+        service: "الخدمة",
+        services: {
+          websiteDevelopment: "تطوير موقع",
+          training: "تدريب",
+          bookInquiry: "استفسار عن الكتاب"
+        },
         email: "البريد الإلكتروني",
-        message: "رسالتك",
+        message: "الرسالة",
         send: "إرسال"
       },
       success: "شكراً لك! تم إرسال رسالتك."
@@ -193,8 +247,7 @@ const i18n = {
             name: "الاسم الكامل",
             service: "الخدمة المطلوبة",
             note: "ملاحظة (اختياري)",
-            email: "البريد الإلكتروني",
-            message: "وصف الموقع المطلوب"
+            email: "البريد الإلكتروني"
           },
           // ...existing keys...
         },
@@ -217,81 +270,108 @@ const i18n = {
     }
   },
   tr: {
-    companyName: "code sixteen ninty seven",
-    nav: { home: "Anasayfa", about: "Hakkımızda", projects: "Projeler", founder: "Kurucu", contact: "İletişim" },
+    companyName: "Code Sixteen Ninety Seven",
+    nav: { home: "Anasayfa", about: "Hakkımızda", projects: "Projeler", books: "Kitaplar", founder: "Kurucu", contact: "İletişim" },
     header: { requestService: "Hizmet Talebi" },
     hero: {
       tagline: "Fark yaratan dijital çözümler üretiyoruz.",
       scroll: "Aşağı Kaydır"
     },
     about: {
-      title: "Hakkımızda",
-      desc: "İki yıl önce kuruldu. Farklı alanlarda birçok gerçek projeyi tamamladık. En önemlilerinden bazıları: Göçmenlik hizmetleri konusunda uzman bir şirket için Kanada göçmenlik başvuru platformu, sağlık ve eğitim platformları ve diğerleri."
+      title: "Neden Code 16.97?",
+      desc: "Code 16.97 adı, Nahl Suresi'nin 16. suresi ve 97. ayetinden ilham alınmıştır: “Erkek veya kadın, kim iman etmiş olarak iyi işler yaparsa, ona mutlaka güzel bir hayat yaşatacağız ve onları yaptıklarının en güzeliyle mükâfatlandıracağız.” Bu ayet benim için sadece güzel bir anlam taşıyan bir ayet değil; hayatımda benimsediğim bir ilkedir: iyilik yapmak, yaptığım işi en iyi şekilde gerçekleştirmeye çalışmak ve ortaya anlamlı ve değerli işler koymak. 16:97 ismi de buradan gelir. Yaptığımız işte gösterdiğimiz özenin ve mükemmelliğin yolculuğun bir parçası olduğunu ve bugün inşa ettiklerimizin güzel bir iz bırakması gerektiğini hatırlatır. Her kod satırında, her derste ve her projede — amaç, anlam ve özenle üretmektir."
     },
     projects: {
       title: "Projeler",
-      filters: { all: "Tümü", healthcare: "Sağlık", education: "Eğitim" },
       details: {
         diabetes: {
-          title: "My Diabetes Friend / Diyabetliyim",
-          desc: "Hastalar ve doktorlar için diyabet takip platformu. Günlük ölçümler, geri bildirim ve çoklu dil desteği (Arapça, Türkçe).",
-          tags: ["Web Uygulaması", "Sağlık", "Çok Dilli"]
+          title: "Diyabet Platformu",
+          desc: "Diyabet hastalarının sağlık verilerini kolayca takip edip düzenlemelerine yardımcı olan dijital bir platform: kan şekeri ve insülin ölçümleri, tıbbi notlar, tahliller ve randevular. Hastayı doğrudan doktoruna bağlar; doktor ölçümleri anında görür, yorum yapar ve takibi günlük olarak sürdürür.",
+          tags: [],
+          buttons: [
+            { label: "Arapça / İngilizce demo", url: "https://diyabet-ar.vercel.app/index.html" }
+          ]
         },
-        hospital: {
-          title: "Sağlık Randevu & Hastane Yönetim Sistemi",
-          desc: "Çok dilli (İngilizce & Arapça) randevu, hastane yönetimi ve hasta kayıt sistemi.",
-          tags: ["Web Uygulaması", "Sağlık", "Yönetim"]
+        diabetesTurkish: {
+          title: "Diyabet Platformu (Türkçe Sürüm)",
+          desc: "Diyabet hastalarının sağlık verilerini kolayca takip edip düzenlemelerine yardımcı olan dijital bir platform: kan şekeri ve insülin ölçümleri, tıbbi notlar, tahliller ve randevular. Hastayı doğrudan doktoruna bağlar; doktor ölçümleri anında görür, yorum yapar ve takibi günlük olarak sürdürür.",
+          tags: [],
+          buttons: [
+            { label: "Türkçe demo", url: "https://diyabetliyim.vercel.app/index.html" }
+          ]
         },
-        school: {
-          title: "Okul Yönetim Web Sitesi",
-          desc: "Modern okul tanıtım ve öğrenci/veli bilgi sistemi. Kolay erişim ve yönetim için tasarlandı.",
-          tags: ["Web Uygulaması", "Eğitim"]
+        alnandeha: {
+          title: "Alnandeha",
+          desc: "Her rol için ayrı arayüzü olan Suriyeli bir yemek siparişi ve teslimat platformu: müşteri sipariş verir ve takip eder, satıcı menüsünü ve siparişlerini yönetir, sürücü siparişleri teslim alıp ulaştırır, muhasebeci ödemeleri ve hesapları izler, yönetici ise tüm sistemi tek bir panelden kontrol eder.",
+          tags: [],
+          buttons: [
+            { label: "Canlı demo", url: "https://alnandeha-demo-web.onrender.com" }
+          ]
+        },
+        itqan: {
+          title: "Itqan (إتقان)",
+          desc: "Suriye'deki bir eğitim kurumu için 9. sınıf ve Bakalorya (sayısal ve sözel) öğrencilerine yönelik kapsamlı bir öğrenme platformu. Mobil uygulama deneyimi sunan bir web uygulaması.",
+          tags: ["Geliştiriliyor"],
+          features: [
+            "Her ders ve konu için yapay zekâ ile üretilen anlama soruları",
+            "Sırayla açılan dersler, ilerleme çubuğu ve zayıf nokta takibi",
+            "Geçmiş sınav soruları ve öğretmen testleri",
+            "Öğrenci, öğretmen, veli ve yönetici panelleri",
+            "Velilerin çocuklarının ilerlemesini ve öğretmen değerlendirmelerini takip etmesi",
+            "Esnek abonelik: tam paket veya tek ders"
+          ],
+          buttons: [
+            { label: "Yakında", url: "#", disabled: true }
+          ]
         }
       },
-      viewDetails: "Detayları Gör"
+    },
+    books: {
+      title: "Kitaplar",
+      items: {
+        book1: {
+          title: "C++ Söz Dizimi",
+          desc: "C++ söz dizimi sıfırdan, Arapça, adım adım ve her derste pratik örneklerle.",
+          amazonLabel: "Amazon'dan Sipariş Ver"
+        },
+        book2: {
+          title: "Algoritmalar ve Programlama Problemleri (1. Bölüm)",
+          desc: "Düzenli problem çözme: düşünme, algoritma, akış şeması, kod ve çözümün neden çalıştığı — alıştırma problemleriyle.",
+          amazonLabel: "Yakında Amazon'da"
+        },
+        book3: {
+          title: "C++ Dilini Tamamlama (İleri Seviye C++)",
+          desc: "İleri seviye konularla ve ayrıntılı açıklamalarla C++'ı tamamlama.",
+          amazonLabel: "Yakında Amazon'da"
+        },
+        book4: {
+          title: "Algoritmalar ve Programlama Problemleri (2. Kısım)",
+          desc: "Daha ileri seviyede yapılandırılmış problem çözme: düşünme, algoritma, akış şeması, kod ve çözümün neden çalıştığı — ileri C++ ile alıştırma problemleri.",
+          amazonLabel: "Yakında Amazon'da"
+        }
+      }
     },
       leadership: {
-        title: "Liderlik Ekibi",
+        title: "Hakkımda",
         oula: {
-          name: "Oula Abd Almoty",
-          title: "Kurucu & Yazılım Geliştirme Lideri",
-          bio: "Kurucu & Yazılım Geliştirme Lideri. Platformun tüm yazılım tasarımından, sistemlerin geliştirilmesinden, teknik altyapının yönetiminden ve dijital çözümlerin kalite ve güvenliğinden sorumludur. Sağlık ve idari gereksinimleri entegre, ölçeklenebilir teknik sistemlere dönüştürür ve projenin teknik vizyonunu fikirden uygulamaya kadar yönetir. Yazılım mühendisliği yöneticisi ve tam kapsamlı web geliştirici. 5+ yıl boyunca ölçeklenebilir, çok dilli ve sağlık odaklı dijital platformlar geliştirdi. Yazılım geliştirme departmanını yönetir, sistem mimarisi, kod kalitesi ve teknik stratejiden sorumludur."
+          name: "Ola Abd Almoty",
+          title: "Yazılım Mühendisi ve Programlama Eğitmeni",
+          bio: "Ben Ola Abd Almoty. Yazılım geliştirme ve dijital çözümler geliştirme alanında yaklaşık beş yıllık deneyime sahip bir Yazılım Mühendisiyim. Farklı şirketlerle çeşitli projelerde çalıştım ve Türkiye’de öğrencilere programlama eğitimi ve uygulamalı eğitimler verdim. Bugün Code 16.97 markasını yazılım geliştirme ve programlama eğitimini bir araya getiren eğitim ve teknoloji odaklı bir marka olarak geliştiriyorum. Arapça programlama kitapları yazıyor, uygulamalı eğitim içerikleri hazırlıyor ve gerçek ihtiyaçlara yönelik web siteleri, web uygulamaları ve dijital çözümler geliştiriyorum. Programlamanın kod ezberlemekten ibaret olmadığına inanıyorum. Önemli olan problemi anlamak, analiz etmek ve doğru çözümü geliştirmektir. Code Smart, Not Hard."
         },
-        mohammad: {
-          name: "Mohammad Rajab Bojerami",
-          title: "Sağlık Sistemleri & Operasyonlar Müdürü",
-          bio: "Sağlık Sistemleri & Operasyonlar Müdürü. Sağlık bilimleri mezunu, ekip yönetimi ve tüm taraflar arasında koordinasyon konusunda deneyimli. Kurucu, teknik ekip ve dış ilişkiler ekibi arasında ana bağlantı noktasıdır. Projeyi tamamen yönetir, iş akışını organize eder, uygulamayı takip eder ve tüm çabaların tek bir vizyon altında uyumlu olmasını sağlar. Üniversite mezunu, 8+ yıl genel idare ve proje yönetimi deneyimi. Operasyonel planlama, organizasyonel koordinasyon ve büyük ölçekli projelerin yönetiminde uzman. Verimlilik, yönetişim ve teslimata odaklanır."
-        },
-        alaa: {
-          name: "Alaa Sharifa",
-          title: "İletişim & Halkla İlişkiler Müdürü",
-          bio: "İletişim & Halkla İlişkiler Müdürü. İletişim mühendisi, profesyonel iletişim ve ilişki kurma deneyimine sahip. İletişim kanallarını yönetir, kurum ve kişilerle koordinasyon sağlar ve projeyi doğrudan ve resmi iletişimde temsil eder; böylece projenin profesyonel ve net bir imajı sağlanır. Telekomünikasyon mühendisliği mezunu, 8+ yıl halkla ilişkiler ve satış yönetimi deneyimi. Müşteri iletişimi, stratejik ortaklıklar, marka temsili ve teknik/iş ortamlarında müşteri ilişkileri yönetiminde uzmandır."
-        }
-        ,
-        mohammadkhadra: {
-          name: "Mohammad Khadra",
-          title: "Bölgesel Sağlık ve Hükümet İlişkileri Temsilcisi",
-          bio: "Suriye ve Ürdün'de projenin temsilcisi olarak görev yapan eczacı. Sağlık platformunun resmi kurumlar ve ilgili kuruluşlar nezdinde sunumunu yönetir. Hükümetler ve sağlık sektörüyle köprüler kurmaya katkıda bulunur ve projeyi toplantı ve resmi sunumlarda profesyonelce temsil eder."
-        },
-        ahmad: {
-          name: "Ahmad Bojerami",
-          title: "Hükümet İlişkileri Koordinatörü – Suriye",
-          bio: "Suriye'deki resmi kurumlarla koordinasyon ve iletişimden sorumlu, projeyi sunar ve iş birliği için resmi kanallar oluşturur. Projenin Suriye'deki kurumsal yapıyla bağlantısını güçlendirir."
-        }
+
       },
-    locations: {
-      title: "Şubeler",
-      zonguldak: "Zonguldak – Kozlu Şubesi",
-      istanbul: "İstanbul – Avcılar Şubesi"
-    },
     contact: {
       title: "İletişim",
       form: {
-        name: "Ad Soyad",
-        service: "Hizmet Adı",
-        note: "Not (isteğe bağlı)",
+        name: "Ad",
+        service: "Hizmet",
+        services: {
+          websiteDevelopment: "Web Sitesi Geliştirme",
+          training: "Eğitim",
+          bookInquiry: "Kitap Hakkında Bilgi"
+        },
         email: "E-posta",
-        message: "Mesajınız",
+        message: "Mesaj",
         send: "Gönder"
       },
       success: "Teşekkürler! Mesajınız gönderildi."
@@ -301,8 +381,7 @@ const i18n = {
             name: "Ad Soyad",
             service: "İstediğiniz hizmet",
             note: "Not (isteğe bağlı)",
-            email: "E-posta",
-            message: "İstediğiniz web sitesini açıklayın"
+            email: "E-posta"
           },
           // ...existing keys...
         },
@@ -348,6 +427,7 @@ function updateTexts() {
   });
   // Project cards (re-render for language)
   renderProjects();
+  renderBooks();
   // Footer
   document.getElementById("footerText").textContent =
     `© ${new Date().getFullYear()} ${dict.companyName}. ${currentLang === "ar" ? "جميع الحقوق محفوظة." : currentLang === "tr" ? "Tüm hakları saklıdır." : "All rights reserved."}`;
@@ -447,65 +527,112 @@ window.addEventListener("resize", () => {
 const projectsData = [
   {
     key: "diabetes",
-    filter: "healthcare",
-    img: '<img src="media/diyabetliyim.png" alt="Diabetes Project" style="width:100%;height:100%;object-fit:contain;max-height:120px;">',
+    img: "media/arabic.png"
   },
   {
-    key: "hospital",
-    filter: "healthcare",
-    img: '<img src="media/hospital.png" alt="Health Program" style="width:100%;height:100%;object-fit:contain;max-height:120px;">',
+    key: "diabetesTurkish",
+    img: "media/turk (1).png"
   },
   {
-    key: "school",
-    filter: "education",
-    img: '<img src="media/school.png" alt="Educational Program" style="width:100%;height:100%;object-fit:contain;max-height:120px;">',
+    key: "alnandeha",
+    img: "media/اللوغو — على تركواز غامق@1x.png"
+  },
+  {
+    key: "itqan",
+    img: "media/شعار إتقان المطرّز على قماش داكن.png"
   }
 ];
 
+const booksData = [
+  {
+    key: "book1",
+    cover: "media/Book1_3D_mockup.png",
+    amazonUrl: "https://www.amazon.com/gp/product/B0HVR6DY4T?ref_=dbs_m_mng_rwt_calw_tkin_0&storeType=ebooks#detailBullets_feature_div"
+  },
+  { key: "book2", cover: "media/Book2_3D_mockup.png" },
+  { key: "book3", cover: "media/Book3_3D_mockup.png" },
+  { key: "book4", cover: "media/Book4_3D_mockup.png" }
+];
+
 // --- Render Projects Grid ---
-function renderProjects(filter = "all") {
+function renderProjects() {
   const dict = i18n[currentLang].projects.details;
   const grid = document.getElementById("projectsGrid");
   grid.innerHTML = "";
   projectsData.forEach(proj => {
-    if (filter !== "all" && proj.filter !== filter) return;
     const p = dict[proj.key];
     const card = document.createElement("div");
     card.className = "project-card";
     card.innerHTML = `
-      <div class="project-img">${proj.img}</div>
+      <div class="project-img">${proj.img ? `<img src="${proj.img}" alt="${p.title}" style="width:100%;height:100%;object-fit:contain;max-height:120px;">` : ""}</div>
       <div class="project-content">
         <div>
           <div class="project-title">${p.title}</div>
-          <div class="project-desc">${p.desc}</div>
+          <div class="project-desc">${p.desc}${p.notePosition === "description" ? `<br><small>${p.note}</small>` : ""}</div>
           <div class="project-tags">
             ${p.tags.map(tag => `<span class="project-tag">${tag}</span>`).join("")}
           </div>
+          ${p.features ? `<ul class="project-desc">${p.features.map(feature => `<li>${feature}</li>`).join("")}</ul>` : ""}
         </div>
         <div class="project-actions">
-          <button class="project-details-btn" data-key="${proj.key}">${i18n[currentLang].projects.viewDetails}</button>
+          <div style="text-align:right;">
+            ${p.buttons.map(button => `<button type="button" class="project-details-btn" data-url="${button.url}" ${button.disabled ? "disabled" : ""}>${button.label}</button>`).join(" ")}
+            ${p.notePosition === "button" ? `<br><small>${p.note}</small>` : ""}
+          </div>
         </div>
       </div>
     `;
     grid.appendChild(card);
   });
-  // Details modal
   document.querySelectorAll(".project-details-btn").forEach(btn => {
     btn.onclick = function() {
-      showProjectModal(this.getAttribute("data-key"));
+      window.open(this.getAttribute("data-url"), "_blank", "noopener,noreferrer");
     };
   });
 }
 renderProjects();
 
-// --- Project Filter Buttons ---
-document.querySelectorAll(".filter-btn").forEach(btn => {
-  btn.addEventListener("click", function() {
-    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
-    this.classList.add("active");
-    renderProjects(this.getAttribute("data-filter"));
+// --- Render Books Grid ---
+function renderBooks() {
+  const dict = i18n[currentLang].books.items;
+  const grid = document.getElementById("booksGrid");
+  grid.innerHTML = "";
+  booksData.forEach(book => {
+    const details = dict[book.key];
+    const coverMarker = book.key === "book2"
+      ? "<!-- COVER_BOOK_2 -->"
+      : book.key === "book3" ? "<!-- COVER_BOOK_3 -->"
+        : book.key === "book4" ? "<!-- COVER_BOOK_4 -->" : "";
+    const cover = `${coverMarker}<img src="${book.cover}" alt="${book.key === "book1" ? details.title : ""}" style="width:100%;height:100%;object-fit:contain;max-height:120px;">`;
+    const amazonButton = book.amazonUrl
+      ? `<!-- AMAZON_LINK_BOOK_1 --><button type="button" class="project-details-btn book-amazon-btn" data-url="${book.amazonUrl}">${details.amazonLabel}</button>`
+      : book.key === "book2"
+        ? `<!-- AMAZON_LINK_BOOK_2 --><button type="button" class="project-details-btn book-amazon-btn" disabled>${details.amazonLabel}</button>`
+        : book.key === "book3"
+          ? `<!-- AMAZON_LINK_BOOK_3 --><button type="button" class="project-details-btn book-amazon-btn" disabled>${details.amazonLabel}</button>`
+          : `<!-- AMAZON_LINK_BOOK_4 --><button type="button" class="project-details-btn book-amazon-btn" disabled>${details.amazonLabel}</button>`;
+    const card = document.createElement("div");
+    card.className = "project-card";
+    card.innerHTML = `
+      <div class="project-img">${cover}</div>
+      <div class="project-content">
+        <div>
+          <div class="project-title">${details.title}</div>
+          <div class="project-desc">${details.desc}</div>
+          <div class="project-tags"></div>
+        </div>
+        <div class="project-actions">${amazonButton}</div>
+      </div>
+    `;
+    grid.appendChild(card);
   });
-});
+  document.querySelectorAll(".book-amazon-btn[data-url]").forEach(btn => {
+    btn.onclick = function() {
+      window.open(this.getAttribute("data-url"), "_blank", "noopener,noreferrer");
+    };
+  });
+}
+renderBooks();
 
 // --- Project Modal ---
 function showProjectModal(key) {
@@ -537,7 +664,6 @@ contactForm.addEventListener("submit", function(e) {
     name: document.getElementById("contactName").value,
     email: document.getElementById("contactEmail").value,
     service: document.getElementById("contactService").value,
-    note: document.getElementById("contactNote").value,
     message: document.getElementById("contactMessage").value
   };
 
@@ -623,27 +749,18 @@ document.getElementById("nextStep").onclick = () => {
       step.querySelector(".form-error").textContent = "*";
     }
   }
-  if (currentStep === 4) {
-    const val = document.getElementById("serviceMessage").value.trim();
-    if (!val) {
-      valid = false;
-      step.querySelector(".form-error").textContent = "*";
-    }
-  }
   if (valid) {
-    if (currentStep === 5) {
+    if (currentStep === 3) {
       // Show summary
       const name = document.getElementById("serviceName").value.trim();
       const service = document.getElementById("serviceTypeText").value.trim();
       const note = document.getElementById("serviceNote").value.trim();
       const email = document.getElementById("serviceEmail").value.trim();
-      const message = document.getElementById("serviceMessage").value.trim();
       document.getElementById("serviceSummary").innerHTML = `
         <b>${name}</b><br>
         <span>${service}</span><br>
         <span>${note}</span><br>
-        <span>${email}</span><br>
-        <span>${message}</span>
+        <span>${email}</span>
       `;
     }
     if (currentStep < steps.length - 1) showStep(++currentStep);
@@ -655,8 +772,7 @@ serviceForm.onsubmit = function(e) {
     name: document.getElementById("serviceName").value,
     service: document.getElementById("serviceTypeText").value,
     note: document.getElementById("serviceNote").value,
-    email: document.getElementById("serviceEmail").value,
-    message: document.getElementById("serviceMessage").value
+    email: document.getElementById("serviceEmail").value
   };
   // 1️⃣ Send to admin
   emailjs.send(
