@@ -21,7 +21,7 @@ const i18n = {
           desc: "A digital platform that helps people with diabetes track and organize their health data easily: blood sugar and insulin readings, medical notes, lab tests, and appointments. It connects patients directly with their doctor, who can see readings instantly, add comments, and follow up day by day.",
           tags: [],
           buttons: [
-            { label: "Demo link", url: "https://diyabet-ar.vercel.app/index.html" }
+            { label: "Demo link - Arabic / English version", url: "https://diyabet-ar.vercel.app/index.html" }
           ]
         },
         diabetesTurkish: {
@@ -29,7 +29,7 @@ const i18n = {
           desc: "A digital platform that helps people with diabetes track and organize their health data easily: blood sugar and insulin readings, medical notes, lab tests, and appointments. It connects patients directly with their doctor, who can see readings instantly, add comments, and follow up day by day.",
           tags: [],
           buttons: [
-            { label: "Demo link", url: "https://diyabetliyim.vercel.app/index.html" }
+            { label: "Demo link - Turkish version", url: "https://diyabetliyim.vercel.app/index.html" }
           ]
         },
         alnandeha: {
@@ -155,7 +155,7 @@ const i18n = {
           desc: "منصة رقمية تساعد مرضى السكري على متابعة بياناتهم الصحية وتنظيمها بسهولة: تسجيل قراءات السكر والأنسولين، والملاحظات الطبية، والتحاليل، والمواعيد. تربط المريض بطبيبه مباشرة، فيرى الطبيب القراءات فوراً ويعلّق عليها ويتابع الحالة أولاً بأول.",
           tags: [],
           buttons: [
-            { label: "رابط تجريبي", url: "https://diyabet-ar.vercel.app/index.html" }
+            { label: "رابط تجريبي - النسخة العربية / الإنجليزية", url: "https://diyabet-ar.vercel.app/index.html" }
           ]
         },
         diabetesTurkish: {
@@ -163,7 +163,7 @@ const i18n = {
           desc: "منصة رقمية تساعد مرضى السكري على متابعة بياناتهم الصحية وتنظيمها بسهولة: تسجيل قراءات السكر والأنسولين، والملاحظات الطبية، والتحاليل، والمواعيد. تربط المريض بطبيبه مباشرة، فيرى الطبيب القراءات فوراً ويعلّق عليها ويتابع الحالة أولاً بأول.",
           tags: [],
           buttons: [
-            { label: "رابط تجريبي", url: "https://diyabetliyim.vercel.app/index.html" }
+            { label: "رابط تجريبي - النسخة التركية", url: "https://diyabetliyim.vercel.app/index.html" }
           ]
         },
         alnandeha: {
@@ -289,7 +289,7 @@ const i18n = {
           desc: "Diyabet hastalarının sağlık verilerini kolayca takip edip düzenlemelerine yardımcı olan dijital bir platform: kan şekeri ve insülin ölçümleri, tıbbi notlar, tahliller ve randevular. Hastayı doğrudan doktoruna bağlar; doktor ölçümleri anında görür, yorum yapar ve takibi günlük olarak sürdürür.",
           tags: [],
           buttons: [
-            { label: "Demo bağlantısı", url: "https://diyabet-ar.vercel.app/index.html" }
+            { label: "Demo bağlantısı - Arapça / İngilizce sürüm", url: "https://diyabet-ar.vercel.app/index.html" }
           ]
         },
         diabetesTurkish: {
@@ -297,7 +297,7 @@ const i18n = {
           desc: "Diyabet hastalarının sağlık verilerini kolayca takip edip düzenlemelerine yardımcı olan dijital bir platform: kan şekeri ve insülin ölçümleri, tıbbi notlar, tahliller ve randevular. Hastayı doğrudan doktoruna bağlar; doktor ölçümleri anında görür, yorum yapar ve takibi günlük olarak sürdürür.",
           tags: [],
           buttons: [
-            { label: "Demo bağlantısı", url: "https://diyabetliyim.vercel.app/index.html" }
+            { label: "Demo bağlantısı - Türkçe sürüm", url: "https://diyabetliyim.vercel.app/index.html" }
           ]
         },
         alnandeha: {
