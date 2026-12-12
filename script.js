@@ -21,7 +21,7 @@ const i18n = {
           desc: "A digital platform that helps people with diabetes track and organize their health data easily: blood sugar and insulin readings, medical notes, lab tests, and appointments. It connects patients directly with their doctor, who can see readings instantly, add comments, and follow up day by day.",
           tags: [],
           buttons: [
-            { label: "Arabic / English demo", url: "https://diyabet-ar.vercel.app/index.html" }
+            { label: "Demo link", url: "https://diyabet-ar.vercel.app/index.html" }
           ]
         },
         diabetesTurkish: {
@@ -29,7 +29,7 @@ const i18n = {
           desc: "A digital platform that helps people with diabetes track and organize their health data easily: blood sugar and insulin readings, medical notes, lab tests, and appointments. It connects patients directly with their doctor, who can see readings instantly, add comments, and follow up day by day.",
           tags: [],
           buttons: [
-            { label: "Turkish demo", url: "https://diyabetliyim.vercel.app/index.html" }
+            { label: "Demo link", url: "https://diyabetliyim.vercel.app/index.html" }
           ]
         },
         alnandeha: {
@@ -37,7 +37,7 @@ const i18n = {
           desc: "A Syrian food ordering and delivery platform with a dedicated interface for every role: customers order and track their orders, sellers manage their menus and orders, drivers pick up and deliver, accountants follow payments and accounts, and the admin controls the whole system from one dashboard.",
           tags: [],
           buttons: [
-            { label: "Live demo", url: "https://alnandeha-demo-web.onrender.com" }
+            { label: "Demo link", url: "https://alnandeha-demo-web.onrender.com" }
           ]
         },
         itqan: {
@@ -151,11 +151,11 @@ const i18n = {
       title: "المشاريع",
       details: {
         diabetes: {
-          title: "منصة السكري",
+          title: "منصة السكري(النسخة العربية/ الانجليزية)",
           desc: "منصة رقمية تساعد مرضى السكري على متابعة بياناتهم الصحية وتنظيمها بسهولة: تسجيل قراءات السكر والأنسولين، والملاحظات الطبية، والتحاليل، والمواعيد. تربط المريض بطبيبه مباشرة، فيرى الطبيب القراءات فوراً ويعلّق عليها ويتابع الحالة أولاً بأول.",
           tags: [],
           buttons: [
-            { label: "عربي / English", url: "https://diyabet-ar.vercel.app/index.html" }
+            { label: "رابط تجريبي", url: "https://diyabet-ar.vercel.app/index.html" }
           ]
         },
         diabetesTurkish: {
@@ -163,7 +163,7 @@ const i18n = {
           desc: "منصة رقمية تساعد مرضى السكري على متابعة بياناتهم الصحية وتنظيمها بسهولة: تسجيل قراءات السكر والأنسولين، والملاحظات الطبية، والتحاليل، والمواعيد. تربط المريض بطبيبه مباشرة، فيرى الطبيب القراءات فوراً ويعلّق عليها ويتابع الحالة أولاً بأول.",
           tags: [],
           buttons: [
-            { label: "النسخة التركية", url: "https://diyabetliyim.vercel.app/index.html" }
+            { label: "رابط تجريبي", url: "https://diyabetliyim.vercel.app/index.html" }
           ]
         },
         alnandeha: {
@@ -171,7 +171,7 @@ const i18n = {
           desc: "منصة سورية لطلب الطعام وتوصيله، فيها واجهة خاصة لكل دور: الزبون يطلب ويتابع طلبه، والبائع يدير قائمته وطلباته، والسائق يستلم الطلبات ويوصلها، والمحاسب يتابع الحسابات والمدفوعات، والأدمن يتحكم بكامل النظام من لوحة تحكم واحدة.",
           tags: [],
           buttons: [
-            { label: "شاهد الديمو", url: "https://alnandeha-demo-web.onrender.com" }
+            { label: "رابط تجريبي", url: "https://alnandeha-demo-web.onrender.com" }
           ]
         },
         itqan: {
@@ -289,7 +289,7 @@ const i18n = {
           desc: "Diyabet hastalarının sağlık verilerini kolayca takip edip düzenlemelerine yardımcı olan dijital bir platform: kan şekeri ve insülin ölçümleri, tıbbi notlar, tahliller ve randevular. Hastayı doğrudan doktoruna bağlar; doktor ölçümleri anında görür, yorum yapar ve takibi günlük olarak sürdürür.",
           tags: [],
           buttons: [
-            { label: "Arapça / İngilizce demo", url: "https://diyabet-ar.vercel.app/index.html" }
+            { label: "Demo bağlantısı", url: "https://diyabet-ar.vercel.app/index.html" }
           ]
         },
         diabetesTurkish: {
@@ -297,7 +297,7 @@ const i18n = {
           desc: "Diyabet hastalarının sağlık verilerini kolayca takip edip düzenlemelerine yardımcı olan dijital bir platform: kan şekeri ve insülin ölçümleri, tıbbi notlar, tahliller ve randevular. Hastayı doğrudan doktoruna bağlar; doktor ölçümleri anında görür, yorum yapar ve takibi günlük olarak sürdürür.",
           tags: [],
           buttons: [
-            { label: "Türkçe demo", url: "https://diyabetliyim.vercel.app/index.html" }
+            { label: "Demo bağlantısı", url: "https://diyabetliyim.vercel.app/index.html" }
           ]
         },
         alnandeha: {
@@ -305,7 +305,7 @@ const i18n = {
           desc: "Her rol için ayrı arayüzü olan Suriyeli bir yemek siparişi ve teslimat platformu: müşteri sipariş verir ve takip eder, satıcı menüsünü ve siparişlerini yönetir, sürücü siparişleri teslim alıp ulaştırır, muhasebeci ödemeleri ve hesapları izler, yönetici ise tüm sistemi tek bir panelden kontrol eder.",
           tags: [],
           buttons: [
-            { label: "Canlı demo", url: "https://alnandeha-demo-web.onrender.com" }
+            { label: "Demo bağlantısı", url: "https://alnandeha-demo-web.onrender.com" }
           ]
         },
         itqan: {
